@@ -1,0 +1,3 @@
+One easy way to use the Software Project Visualization is to install it directly into your Eclipse from the last released P2 Update Site. You can them in the linked in the [Releases](https://github.com/kieler/SoftwareProjectViz/releases) (Not released/hosted yet)
+
+If you need the most recent development that is not yet released, look into the [CI Build for the main branch](https://github.com/kieler/SoftwareProjectViz/actions/workflows/build.yml) and download the "KLighD P2 Repository" artifact from the latest build, unzip it and use that as your installation path in your Eclipse. For convenience, we will also add an update site hosting the latest nightly build directly from our website (not yet set up). 
