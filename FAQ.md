@@ -1,0 +1,2 @@
+# The diagram view does not show the correct type of diagram
+The KLighD diagram probably uses the default _EObjectDiagramSynthesis_ instead of your project-specific synthesis. To correct that, go into the 3-dots-menu of the diagram view, on _Syntheses_, and select the _[your project architecture name]DiagramSynthesis_ instead.
