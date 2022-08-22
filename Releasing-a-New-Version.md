@@ -1,0 +1,7 @@
+To release a new version of SPViz, the bundle versions of the Java code for the language server and Eclipse plugins need to be updated.
+
+- run `mvn org.eclipse.tycho:tycho-versions-plugin:set-version -DnewVersion="x.y.z.vyyyymmdd"` in `build/` and commit that change
+- update the [update site](https://github.com/kieler/SoftwareProjectViz/blob/main/build/de.cau.cs.kieler.spviz.repository/siteTemplate/index.html) to reflect the release and commit the changes
+- *(TODO: automate this via GH Actions as well)* locally build the repository via Maven and test it. Remember to add the zipped update site to the final release.
+- Upload release update site to https://rtsys.informatik.uni-kiel.de/~kieler/updatesite/softwareprojectviz/x.y.z.vyyyymmdd/
+- after the sucessfull update, on the master run `mvn org.eclipse.tycho:tycho-versions-plugin:set-version -DnewVersion="x.y.z+1.qualifier"` and push that to origin.
