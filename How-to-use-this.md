@@ -2,11 +2,19 @@
 Once the Plug Ins are installed in your Eclipse, you can start developing your model and visualization with our DSLs to define your project. You can find examples on how such configurations can look like in the [Examples Folder of this Repository](https://github.com/kieler/SoftwareProjectViz/tree/main/examples). When you open the `.spvizmodel` and `.spviz` files in Eclipse, confirm to convert the project to an XText project and it will automatically start generating some Plug-Ins which will generate model files following your defined SPViz model. For the plug-ins to build correctly you have to also load the target platform generated into the `spviz.build/de.cau.cs.kieler.spviz.targetplatform/de.cau.cs.kieler.spviz.targetplatform.target` file into your Eclipse and let it build.
 
 ## Run the visualization from your Eclipse
-Start a runtime Eclipse from your Eclipse with the new Plug Ins enabled and you are good to visualize your project model files! In the runtime Eclipse, open your generated model file (see below) via Open with->other...->Sample Ecore Model Editor and open the KLighD Diagram View via Window->Show View->Other...->KIELER Lightweight Diagrams->Diagram.
+Start a runtime Eclipse from your Eclipse with the new Plug Ins enabled and you are good to visualize your project model files!
+To do this, first open the "Java Perspective" (Window->Perspective->Open Perspective->Java Browsing).
+There, click the little down arrow next to the Play button, and on "Run configurations".
+Double click "Eclipse Application" to create a new launch configuration. Name that as you wish and make sure that your new Plug Ins are checked in the "Plug-Ins" tab of the run configuration.
+In the runtime Eclipse, open your generated model file (see below) via Open with->other...->Sample Ecore Model Editor and open the KLighD Diagram View via Window->Show View->Other...->KIELER Lightweight Diagrams->Diagram.
+The diagram view should now show the start point of a visualization for your project! (If not, see the FAQ).
 
 # Generate the model file for your project
-To generate a model file, you currently have to write a model generator yourself (see the example generator bundles for guidance) or use one of the examples directly. The OSGiViz example can be used by importing that into your Eclipse and executing its `ConfigAndExecuteCli` file as a Java Application with these arguments (fill in the specifics for what you want to generate): `-N <project Name>=<project Name> -P <project Name>=<path to your git repo> -S <path to where the generated model file should be placed>`
-We plan to ease writing an own model generator in the future, for now please orient yourself on one of the examples.
+To generate a model file, you have to write a model generator yourself to show SPViz the location the artifacts of your software project. For your new project, we already generate a working set-up for a project that you can complete to extract information of your software project into a format readable for SPViz.
+You can find this project in `<your model name>.generate` in your development Eclipse. See the `ReadProjectFiles.java` file for further instructions on how to use and extend this initial generator framework and have a look at the other [example generators](https://github.com/kieler/SoftwareProjectViz/tree/main/examples)
+
+You can execute the generator directly from Eclipse by executing its `ConfigAndExecuteCli` file as a Java Application with these arguments (fill in the specifics for what you want to generate): `-N <project Name>=<project Name> -P <project Name>=<path to your git repo> -S <path to where the generated model file should be placed>`
+
 
 # Distribute and use your visualization anywhere!
 
