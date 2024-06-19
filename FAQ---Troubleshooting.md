@@ -1,3 +1,6 @@
+# The Maven build of the generated project does not work / artifacts do not execute correctly when using Eclipse 2024-06 or newer
+The current Eclipse Release 2024-06 uses JavaSE-21, which messes with parts of the build process. Changing the workspace settings to use JavaSE-17 instead fixes this particular problem. For that, right-click on some of the generated Bundles, go to Java Compiler>Configure Workspace Settings... and set the Compiler compilance level to 17 and let SPViz re-generate the bundles (you may need to delete them first).
+
 # The diagram view does not show the correct type of diagram
 The KLighD diagram probably uses the default _EObjectDiagramSynthesis_ instead of your project-specific synthesis. To correct that, go into the 3-dots-menu of the diagram view, on _Syntheses_, and select the _[your project architecture name]DiagramSynthesis_ instead.
 
