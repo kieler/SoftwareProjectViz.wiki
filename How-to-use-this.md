@@ -15,16 +15,19 @@ You can find this project in `<your model name>.generate` in your development Ec
 
 You can execute the generator directly from Eclipse by executing its `ConfigAndExecuteCli` file as a Java Application with these arguments (fill in the specifics for what you want to generate): `-N <project Name>=<project Name> -P <project Name>=<path to your git repo> -S <path to where the generated model file should be placed>`
 
+Alternatively, you can also build and execute the generator from the command line.
+See the next section for the build artifacts for that
 
 # Distribute and use your visualization anywhere!
 
 ## Build artifacts
-While generating the Plug-Ins for your project you may have noticed one of the generated Plug-Ins having your visualization name with a `.build` suffix. This contains the starting point of a Maven build, capable of producing artifacts for two use cases:
+While generating the Plug-Ins for your project you may have noticed one of the generated Plug-Ins having your visualization name with a `.build` suffix. This contains the starting point of a Maven build, capable of producing artifacts for three use cases:
 
 - a standalone jar file containing a [*language server*](https://microsoft.github.io/language-server-protocol/) with an extension to serve diagrams using [KLighD](https://github.com/kieler/klighd) and [KLighD-VSCode](https://github.com/kieler/klighd-vscode) in VS Code Extensions or in standalone websites
 - a P2 *repository* to provide the diagrams for your projects directly in Eclipse using [KLighD](https://github.com/kieler/klighd)
+- a standalone jar file containing the *model generator*.
 
-You can build these by calling `mvn clean package -P ls` for the language server jar or `mvn clean package -P repo` for the P2 repository. The artifacts can be found in the subfolders `[your visualizaition ID].language.server.cli/target/exe/` or `[your visualization ID].repository/target/repository/` respectively.
+You can build the language server and repository by calling `mvn clean package` and to build the generator by calling `mvn clean package -P generator`. The artifacts can be found in the subfolders `[your visualizaition ID].language.server.cli/target/exe/`, `[your visualization ID].repository/target/repository/`, or `[your model id].generate/target`, respectively.
 
 ## Usage of the build artifacts
 You can start the *language server* jar via `java -jar -Dport=5007 [your visualization name].jar` and directly use it. The easier way to use it though is in combination with the [klighd-cli](https://github.com/kieler/klighd-vscode) for local documentation. Have a look into the [local documentation example](https://github.com/kieler/klighd-vscode/tree/main/examples/local-documentation) for klighd-cli to see how to utilize that.
