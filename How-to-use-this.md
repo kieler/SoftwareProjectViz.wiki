@@ -13,7 +13,7 @@ The diagram view should now show the start point of a visualization for your pro
 To generate a model file, you have to write a model generator yourself to show SPViz the location the artifacts of your software project. For your new project, we already generate a working set-up for a project that you can complete to extract information of your software project into a format readable for SPViz.
 You can find this project in `<your model name>.generate` in your development Eclipse. See the `ReadProjectFiles.java` file for further instructions on how to use and extend this initial generator framework and have a look at the other [example generators](https://github.com/kieler/SoftwareProjectViz-examples)
 
-You can execute the generator directly from Eclipse by executing its `ConfigAndExecuteCli` file as a Java Application with these arguments (fill in the specifics for what you want to generate): `-N <project Name>=<project Name> -P <project Name>=<path to your git repo> -S <path to where the generated model file should be placed>`
+You can execute the generator directly from Eclipse by executing its `ConfigAndExecuteCli` file as a Java Application with these arguments (fill in the specifics for what you want to generate): `-N <project Name>=<project Name> -P <project Name>=<path to the project to be analyzed> -S <path to where the generated model file should be placed>`
 
 Alternatively, you can also build and execute the generator from the command line.
 See the next section for the build artifacts for that
@@ -33,3 +33,5 @@ You can build the language server and repository by calling `mvn clean package` 
 You can start the *language server* jar via `java -jar -Dport=5007 [your visualization name].jar` and directly use it. The easier way to use it though is in combination with the [klighd-cli](https://github.com/kieler/klighd-vscode) for local documentation. Have a look into the [local documentation example](https://github.com/kieler/klighd-vscode/tree/main/examples/local-documentation) for klighd-cli to see how to utilize that.
 
 The *repository* may be hosted locally and used as a P2 update site to install the visualization Plug-Ins directly into Eclipse. Don't forget to also install the KLighD Diagram view via [its P2 update site](https://github.com/kieler/KLighD/releases) in Eclipse to be able to use the Plug-Ins.
+
+The model generator can be executed by calling (fill in the specifics for what you want to generate): `java -jar <name of the generated generator .jar file> -N <project Name>=<project Name> -P <project Name>=<path to the project to be analyzed> -S <path to where the generated model file should be placed>`
