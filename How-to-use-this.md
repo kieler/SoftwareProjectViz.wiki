@@ -27,7 +27,7 @@ While generating the Plug-Ins for your project you may have noticed one of the g
 - a P2 *repository* to provide the diagrams for your projects directly in Eclipse using [KLighD](https://github.com/kieler/klighd)
 - a standalone jar file containing the *model generator*.
 
-You can build the language server and repository by calling `mvn clean package` and to build the generator by calling `mvn clean package -P generator`. The artifacts can be found in the subfolders `[your visualizaition ID].language.server.cli/target/exe/`, `[your visualization ID].repository/target/repository/`, or `[your model id].generate/target`, respectively.
+You can build the language server and repository by calling `mvn clean package` and to build the generator by calling `mvn clean package -P generator`. The artifacts can be found in the subfolders `[your visualizaition ID].language.server/target/`, `[your visualization ID].repository/target/repository/`, or `[your model id].generate/target`, respectively.
 
 ## Usage of the build artifacts
 You can start the *language server* jar via `java -jar -Dport=5007 [your visualization name].jar` and directly use it. The easier way to use it though is in combination with the [klighd-cli](https://github.com/kieler/klighd-vscode) for local documentation. Have a look into the [local documentation example](https://github.com/kieler/klighd-vscode/tree/main/examples/local-documentation) for klighd-cli to see how to utilize that.
