@@ -1,3 +1,3 @@
-One easy way to use the Software Project Visualization is to install it directly into your Eclipse from the last released P2 Update Site. You can find them linked in the [Releases](https://github.com/kieler/SoftwareProjectViz/releases)
+One way to use the Software Project Visualization is to install it directly into your Eclipse from the last released P2 Update Site. You can find them linked in the [Releases](https://github.com/kieler/SoftwareProjectViz/releases)
 
 If you need the most recent development that is not yet released, the current build for the main branch is hosted on a nightly basis on [this website](https://rtsys.informatik.uni-kiel.de/~kieler/updatesite/nightly/softwareprojectviz/). You can use the updatesite directly as a source to install the Plugin into your Eclipse.
