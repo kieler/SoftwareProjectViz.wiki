@@ -1,4 +1,5 @@
 ## Overview
+[Download SPViz CLI](https://github.com/kieler/SoftwareProjectViz/releases)
 [Installing SPViz in Eclipse](https://github.com/kieler/SoftwareProjectViz/wiki/Installing-the-Plug-Ins-in-your-Eclipse)
 
 [Using SPViz](https://github.com/kieler/SoftwareProjectViz/wiki/How-to-use-this)
