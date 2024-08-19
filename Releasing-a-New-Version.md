@@ -5,7 +5,7 @@ _Some parts of this may be automatically done by GH Actions already, check that 
 - check out the version that should be the new release on a new local branch named `releases-YYYY-MM-x.y.z`.
 - run `mvn org.eclipse.tycho:tycho-versions-plugin:2.7.3:set-version -DnewVersion="x.y.z.vyyyymmdd"` in `build/` and commit that change
 - update the [update site](https://github.com/kieler/SoftwareProjectViz/blob/main/build/de.cau.cs.kieler.spviz.repository/siteTemplate/index.html) to reflect the release and commit the changes
-- *(TODO: automate this via GH Actions as well)* locally build the repository via Maven and test it. Remember to add the zipped update site to the final release.
+- locally build the repository via Maven and test it.
 - Upload release update site to https://rtsys.informatik.uni-kiel.de/~kieler/updatesite/softwareprojectviz/x.y.z.vyyyymmdd/
 - afterwards, create a tag with `git tag x.y.z.vyyyymmdd`, and push the new commits and tag to the remote.
 - draft a new release, attach all artifacts and create release notes.
