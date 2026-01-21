@@ -3,62 +3,65 @@ The possible views and their filtering are largely dependent on your actual arch
 When initially viewing any project model, a view context model according to your [view context metamodel definition](https://github.com/kieler/SoftwareProjectViz/wiki/The-View-Context-Metamodel-(VC2M)) is created, from where interaction modifies that view context and allows you to browse through the entire project.
 The following images show the general interaction path and how that modifies the underlying view context and the initial view of an unaltered view context.
 
-<!-- insert view-context-interaction image -->
+![view-context-interaction](https://github.com/user-attachments/assets/8944c734-8e49-4b4a-b8bd-756aff7737b0)
+
 Adapted from [Niklas Rentz, Christian Dams, and Reinhard von Hanxleden. “Interactive visualization for OSGi-based projects”. In: 2020 Working Conference on Software Visualization (VISSOFT). Adelaide, Australia: IEEE, Sept. 2020, pp. 84–88](https://doi.org/10.1109/VISSOFT51673.2020.00013), Copyright 2020 IEEE.
 
-<!-- insert spviz-overview-views image -->
+![spviz-overview-views](https://github.com/user-attachments/assets/959393c0-f36b-49d9-86c0-b6073fa411b0)
 
 The view context model can also be stored on disc via the options sidebar to restore a view.
 This requires the project model to be located next to the stored view context model.
 The project model can also be updated and the stored view context model will show the same view configurations, as long as the differences between the model the view context was stored with does not differ too much from the updated version. 
 
-Clicking the expand button <!-- insert icon-restore icon --> on any of the configured views expand that view and shows its contained artifacts, each in their collapsed form initially.
+Clicking the expand button ![icon-restore](https://github.com/user-attachments/assets/f27998c3-f853-42a4-beab-68d08a5b3538) on any of the configured views expand that view and shows its contained artifacts, each in their collapsed form initially.
 
-<!-- insert KLighD-expand-view image -->
+![KLighD-expand-view](https://github.com/user-attachments/assets/0ab3b7c6-e623-4122-b0bc-5b6f3caf69b7)
 
-Clicking the collapse button <!-- insert icon-collapse icon --> in turn collapses that view again.
+Clicking the collapse button ![icon-minimize](https://github.com/user-attachments/assets/c9ae7ecb-9bb5-4320-9103-b37bb0d60b0c) in turn collapses that view again.
 
-Any single artifact can also be expanded with the expand button <!-- insert icon-restore icon --> and collapsed back with the collapse button <!-- insert icon-collapse icon -->.
+Any single artifact can also be expanded with the expand button ![icon-restore](https://github.com/user-attachments/assets/f27998c3-f853-42a4-beab-68d08a5b3538) and collapsed back with the collapse button ![icon-minimize](https://github.com/user-attachments/assets/c9ae7ecb-9bb5-4320-9103-b37bb0d60b0c).
 Depending on the possible connections shown in the view and on artifact views for this type of artifact, the expanded artifact may look different.
 The following images show an expanded bundle that shows connection ports to the left and right side because it is shown in a view that also shows its dependencies. This `...ui` bundle has a dependency (the port to the right) and other bundles have a dependency to it (left port).
 
-<!-- insert expanded-artifact-connections image -->
+![expanded-artifact-connections](https://github.com/user-attachments/assets/f8fc48fd-19ad-4b73-8fad-e86efb0832e9)
 
 The next image shows an external bundle, i.e., a bundle that is part of the project model, but marked as external in the extractor or model DSL and therefore is less opaque and can be filtered in a sidebar option.
 
-<!-- insert expanded-artifact-external image -->
+![expanded-artifact-external](https://github.com/user-attachments/assets/f7abe664-d6a6-42a5-a95f-947c50820761)
 
 The next image shows an artifact that has a defined artifact view.
 With the option for this artifact view enabled in the options sidebar, this feature shows a view of bundles, filtered to show only the bundles contained in this feature.
 
-<!-- insert expanded-artifact-containment image -->
+![expanded-artifact-containment](https://github.com/user-attachments/assets/52521398-a5b6-4d7d-8147-80a1fea57ba0)
 
-The expand all button <!-- insert icon-expand icon --> expands all elements contained in an overview.
+The expand all button ![icon-expand](https://github.com/user-attachments/assets/f4a04899-6278-45bf-af4a-bbdd6adeced1) expands all elements contained in an overview.
 
 All collapsed artifacts in an overview can be hidden and restored with the collapse and expand buttons that are shown inside the overview.
 
-<!-- insert KLighD-expanded-other and KLighD-collapsed-other images -->
+![KLighD-expanded-other](https://github.com/user-attachments/assets/ab6f4834-85c2-4b85-bb11-0731d783a362)
+
+![KLighD-collapsed-other](https://github.com/user-attachments/assets/ba0df813-127f-4c99-bdb1-5721c849df95)
 
 A selected node is highlighted with a blue border color. Furthermore, any directly connected elements and equal elements in different views are highlighted the same way.
 I clicked the `.ui.view` bundle on the left in this following image, all directly connected dependency edges and dependencies are highlighted in blue as well.
 
-<!-- insert KLighD-selection image. -->
+![KLighD-selection](https://github.com/user-attachments/assets/f1fe5e2e-8917-409e-82ff-19815372556a)
 
 Views are usually expanded and connected in-place. That means, the overview node from the initial view context is shown around the content per default.
-To focus on a particular view, the focus button <!-- insert icon-loupe icon --> focuses a view and removes the container around it, while the unfocus button <!-- insert icon-loupe-crossed icon --> unfocuses that element again and shows the view inside the main overview.
+To focus on a particular view, the focus button ![icon-loupe](https://github.com/user-attachments/assets/ddd8d94d-2fbe-4637-ad6c-41371366d867)focuses a view and removes the container around it, while the unfocus button ![icon-loupe-crossed](https://github.com/user-attachments/assets/61c92666-d2c5-4120-a173-e55c45b283c9) unfocuses that element again and shows the view inside the main overview.
 
 As seen above, bundles with connections to other elements have black filled rectangles as ports on their left or right sides.
 Hovering the mouse over such a port indicates the number of connected elements in that direction, while clicking the port expands and connects all required bundles (right bundle ports), requiring bundles (left bundle ports), or the corresponding connections from other artifacts.
 This is the resulting view from clicking once on the right port of the `...ui` bundle from above.
 
-<!-- insert KLighD-connect image -->
+![KLighD-connect](https://github.com/user-attachments/assets/282e4b65-2fe8-4086-a205-634abd98918a)
 
 If all available connections related to a specific port are shown in the view, that port’s fill color changes from black to white.
 To simplify this common use case, clicking the port while holding down the *ctrl* key expands all connections in that direction recursively.
 
-<!-- insert KLighD-connect-recursive image -->
+![KLighD-connect-recursive](https://github.com/user-attachments/assets/50e8f714-9906-4c89-b655-8a0be014c6f9)
 
-The entire dependency or service hierarchy in a view can be connected at once with the connect all button <!-- insert icon-connect icon -->.
+The entire dependency or service hierarchy in a view can be connected at once with the connect all button ![icon-connect](https://github.com/user-attachments/assets/e739839f-7b27-44ad-8ded-699372a4babc).
 This icon is shown in all overviews that can show some connections, i.e., it is shown in the bundle dependencies and services view due to direct connections of their shown artifacts and in the features view due to the implicit dependencies of the contained bundles.
 
 Any type of artifact can be filtered in an overview with a regular expression matching against its identifier.
