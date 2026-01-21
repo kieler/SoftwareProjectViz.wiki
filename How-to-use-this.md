@@ -1,5 +1,5 @@
 # 1. Generate the visualization Plug-Ins
-You can start developing your model and visualization with our DSLs to define your project. You can find examples on how such configurations can look like in the [SPViz Examples Repository](https://github.com/kieler/SoftwareProjectViz-examples).
+You can start developing your model and visualization with our DSLs to define your project. You can find examples on how such configurations can look like in the [SPViz Examples Repository](https://github.com/kieler/SoftwareProjectViz-examples) and a more in-depth description in the wiki sites for the [A2M](https://github.com/kieler/SoftwareProjectViz/wiki/The-Architecture-Metamodel-(A2M))/[VC2M](https://github.com/kieler/SoftwareProjectViz/wiki/The-View-Context-Metamodel-(VC2M)) metamodels.
 ## Via the CLI
 Download the CLI from the latest [release](https://github.com/kieler/SoftwareProjectViz/releases).
 When you execute the CLI, you have to pass your .spviz and/or your .spvizmodel files and it will generate (and if configured also build) a few projects to visualize any project following your architectural description.
