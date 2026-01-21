@@ -18,9 +18,9 @@ The first model is shown on the left, with elements highlighted in red that are 
 Changed elements are highlighted in blue in both models.
 For better readability in this documentation, the left and right models are put beneath each other instead.
 
-<!-- insert klighd-diff-before image -->
+![klighd-diff-before](https://github.com/user-attachments/assets/7ebe237c-7b83-42fc-8570-59c43f273a92)
 
-<!-- insert klighd-diff-after image -->
+![klighd-diff-after](https://github.com/user-attachments/assets/7576980b-029d-43db-8e62-f6f6adb40440)
 
 The first image shows the `incremental` bundle highlighted in red, because it is not part of the second image.
 The two outgoing edges of it are also removed in the second image and therefore highlighted in red in the first image.
